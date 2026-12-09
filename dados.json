@@ -93,6 +93,34 @@
     "categoria": "Serviço",
     "marca": "Merys",
     "capacidade": "até 18.000 BTUs",
-    "valor": 450.0
+    "valor": 450.0,
+    "descricao": "Instalação segura e bem feita de aparelhos split e de janela."
+  },
+  {
+    "id": 13,
+    "nome": "Manutenção Preventiva",
+    "categoria": "Serviço",
+    "marca": "Merys",
+    "capacidade": "Revisão completa",
+    "valor": 250.0,
+    "descricao": "Revisões periódicas para evitar problemas e economizar energia."
+  },
+  {
+    "id": 14,
+    "nome": "Reparo de Geladeiras e Freezers",
+    "categoria": "Serviço",
+    "marca": "Merys",
+    "capacidade": "Residencial e comercial",
+    "valor": 180.0,
+    "descricao": "Diagnóstico e conserto de equipamentos residenciais e comerciais."
+  },
+  {
+    "id": 15,
+    "nome": "Limpeza e Higienização",
+    "categoria": "Serviço",
+    "marca": "Merys",
+    "capacidade": "Split e janela",
+    "valor": 200.0,
+    "descricao": "Limpeza completa do ar-condicionado para um ar mais saudável."
   }
 ]
