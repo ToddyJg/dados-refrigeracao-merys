@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nome": "Ar-condicionado Split 9.000 BTUs",
+    "categoria": "Ar-condicionado",
+    "marca": "Gree",
+    "capacidade": "9.000 BTUs",
+    "valor": 1899.9
+  },
+  {
+    "id": 2,
+    "nome": "Ar-condicionado Split 12.000 BTUs",
+    "categoria": "Ar-condicionado",
+    "marca": "Samsung",
+    "capacidade": "12.000 BTUs",
+    "valor": 2399.9
+  },
+  {
+    "id": 3,
+    "nome": "Ar-condicionado Split Inverter 18.000 BTUs",
+    "categoria": "Ar-condicionado",
+    "marca": "LG",
+    "capacidade": "18.000 BTUs",
+    "valor": 3799.9
+  },
+  {
+    "id": 4,
+    "nome": "Geladeira Frost Free Duplex 400 L",
+    "categoria": "Geladeira",
+    "marca": "Brastemp",
+    "capacidade": "400 litros",
+    "valor": 3499.9
+  },
+  {
+    "id": 5,
+    "nome": "Geladeira Side by Side 540 L",
+    "categoria": "Geladeira",
+    "marca": "Electrolux",
+    "capacidade": "540 litros",
+    "valor": 5999.9
+  },
+  {
+    "id": 6,
+    "nome": "Freezer Horizontal 300 L",
+    "categoria": "Freezer",
+    "marca": "Consul",
+    "capacidade": "300 litros",
+    "valor": 2799.9
+  },
+  {
+    "id": 7,
+    "nome": "Freezer Vertical 280 L",
+    "categoria": "Freezer",
+    "marca": "Electrolux",
+    "capacidade": "280 litros",
+    "valor": 3299.9
+  },
+  {
+    "id": 8,
+    "nome": "Bebedouro de Pressão Gelágua",
+    "categoria": "Bebedouro",
+    "marca": "IBBL",
+    "capacidade": "3 litros por hora",
+    "valor": 699.9
+  },
+  {
+    "id": 9,
+    "nome": "Balcão Refrigerado Expositor 1,5 m",
+    "categoria": "Refrigeração Comercial",
+    "marca": "Metalfrio",
+    "capacidade": "420 litros",
+    "valor": 7499.9
+  },
+  {
+    "id": 10,
+    "nome": "Câmara Fria Modular 2x2 m",
+    "categoria": "Refrigeração Comercial",
+    "marca": "Fricon",
+    "capacidade": "8 metros cúbicos",
+    "valor": 18900.0
+  },
+  {
+    "id": 11,
+    "nome": "Frigobar 120 L",
+    "categoria": "Frigobar",
+    "marca": "Consul",
+    "capacidade": "120 litros",
+    "valor": 1599.9
+  },
+  {
+    "id": 12,
+    "nome": "Instalação de Ar-condicionado Split",
+    "categoria": "Serviço",
+    "marca": "Merys",
+    "capacidade": "até 18.000 BTUs",
+    "valor": 450.0
+  }
+]
